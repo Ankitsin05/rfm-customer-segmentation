@@ -1,0 +1,6 @@
+segment,customer_count,pct_customers,avg_recency,avg_frequency,total_revenue
+Champions,231,21.45,11.0,3.6,592478.55
+"Loyal Customers",366,33.98,23.6,1.4,174242.70
+"Cant Lose Them",164,15.23,41.4,1.0,99939.99
+"Hibernating / Low Value",268,24.88,40.6,1.0,53422.53
+"At Risk",48,4.46,40.0,2.2,31690.32
